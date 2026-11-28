@@ -1,6 +1,6 @@
 cask "coladrio" do
-  version "0.9.28"
-  sha256 "417a31d98397e39ab59963fbcc31cbcf6b2a7a45cae80c27272d7b9d9ef49012"
+  version "0.9.29"
+  sha256 "298877126bb3744d82bfdf7f4845ce6222961ed9609b54d5ce00e8d42dfb0e8e"
 
   url "https://github.com/lakecam/homebrew-tap/releases/download/coladrio-v#{version}/Coladrio-#{version}.dmg"
   name "Coladrio"
